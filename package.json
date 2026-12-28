@@ -1,9 +1,0 @@
-{
-  "name": "great-robbery-manual",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "Great Robbery Manual: the whole game in one small server",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
